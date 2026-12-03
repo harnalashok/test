@@ -42,6 +42,7 @@ if pdfinfo sports.pdf >/dev/null 2>&1; then
 else
     echo "sports.pdf is corrupted"
     echo "Manually Download from: https://github.com/harnalashok/LLMs/tree/main/crewaiModels/Exercises/data"
+    echo "And keep it in: /home/ashok/crewai_pjt/python_approach/CR1_files"
 fi
 
 cd ~/
