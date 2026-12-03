@@ -41,6 +41,7 @@ if pdfinfo sports.pdf >/dev/null 2>&1; then
     echo "sports.pdf is valid"
 else
     echo "sports.pdf is corrupted"
+    echo "Download from: https://github.com/harnalashok/LLMs/tree/main/crewaiModels/Exercises"
 fi
 
 cd ~/
