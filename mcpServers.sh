@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# LAst amended: 27th Sep, 2026
+# LAst amended: 03rd Dec, 2026
 
 ## =========
 # Replace existing mcp_servers folder in WSL ubuntu 
